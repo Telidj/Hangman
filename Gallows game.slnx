@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Gallows game/Gallows game.vcxproj" Id="04c8456f-2505-47e5-906e-9ed10dfd7abd" />
+</Solution>
